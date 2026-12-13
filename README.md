@@ -6,7 +6,7 @@
 
 Made by [Vxlancity](https://github.com/Vxlancity).
 
-[![Device](https://img.shields.io/badge/device-Galaxy%20S23%20Ultra-2ea44f)](#-tested-on)
+[![Device](https://img.shields.io/badge/device-Galaxy%20S23%20Ultra-2ea44f)](#-limits)
 [![One UI](https://img.shields.io/badge/one%20ui-8%20%2F%20android%2016-1f6feb)](#-requirements)
 [![scrcpy](https://img.shields.io/badge/scrcpy-5.1-8957e5)](https://github.com/Genymobile/scrcpy)
 [![Status](https://img.shields.io/badge/status-working-2ea44f)](#-limits)
